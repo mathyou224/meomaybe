@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>MeoMaybe</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background-color: #f0f0f0; padding: 50px; }
+        h1 { color: #ff6600; }
+        iframe { margin-top: 20px; border: none; }
+        a { display: block; margin-top: 20px; color: #0066cc; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>MeoMaybe</h1>
+    <p>Nhấn vào link bên dưới để mở bài hát trên YouTube:</p>
+    <a href="https://www.youtube.com/watch?v=qcnd4-vqaQ8&list=RDqcnd4-vqaQ8&start_radio=1" target="_blank">
+        https://www.youtube.com/watch?v=qcnd4-vqaQ8&list=RDqcnd4-vqaQ8&start_radio=1
+    </a>
+    <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/qcnd4-vqaQ8?list=RDqcnd4-vqaQ8" 
+        allowfullscreen>
+    </iframe>
+</body>
+</html>
